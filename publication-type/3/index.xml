@@ -5,12 +5,36 @@
     <link>https://lakshmiraut.github.io/publication-type/3/</link>
       <atom:link href="https://lakshmiraut.github.io/publication-type/3/index.xml" rel="self" type="application/rss+xml" />
     <description>3</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 18 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 11 Oct 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://lakshmiraut.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>3</title>
       <link>https://lakshmiraut.github.io/publication-type/3/</link>
     </image>
+    
+    <item>
+      <title>Early Childhood Development, Earnings Inequality, and Social Mobility in an Education Signaling Model</title>
+      <link>https://lakshmiraut.github.io/publication/workpaper/2026-10-11_ecd-signaling_equilibrium/</link>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://lakshmiraut.github.io/publication/workpaper/2026-10-11_ecd-signaling_equilibrium/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Measurable Groups, Projective Limits, and Haar Measure: Construction, Coincidence, and Applications</title>
+      <link>https://lakshmiraut.github.io/publication/workpaper/2026-09-15-measurable_group_projective_limits_haar_measure/</link>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://lakshmiraut.github.io/publication/workpaper/2026-09-15-measurable_group_projective_limits_haar_measure/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Economic Epidemiology of Malaria and Economic Growth</title>
+      <link>https://lakshmiraut.github.io/publication/workpaper/2026-07-22_economic_epidemiology_of_malar_unpublished/</link>
+      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://lakshmiraut.github.io/publication/workpaper/2026-07-22_economic_epidemiology_of_malar_unpublished/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Generative AI for Synthetic Tabular Data: Privacy, Utility, and Sensitivity of Downstream Policy Inference using HRS Data</title>
